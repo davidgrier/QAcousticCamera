@@ -25,14 +25,15 @@ jobs:
     name: Types (pyright)
     runs-on: ubuntu-latest
     # Pyright is pinned: a newer version finds new things, for us to fix
-    # when we choose to move.  PyQt6 6.12.1 types every QtCore.Signal(...)
-    # as missing an argument: stay on 6.12.0 until the stubs are right.
+    # when we choose to move.  So is PyQt6, whose stubs it reads: those of
+    # 6.12.1 were wrong.  There is no PyQt6-Qt6 6.12.2: PyQt6 6.12.2 runs on
+    # the Qt of 6.12.1.
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pyright==1.1.414 PyQt6==6.12.0 PyQt6-Qt6==6.12.0 qtpy numpy pandas scipy pyqtgraph parse
+      - run: pip install pyright==1.1.414 PyQt6==6.12.2 PyQt6-Qt6==6.12.1 qtpy numpy pandas scipy pyqtgraph parse
       - run: pip install git+https://github.com/davidgrier/QInstrument.git git+https://github.com/davidgrier/QPolargraph.git
       - run: pip install -e . --no-deps
       - run: pyright
