@@ -34,7 +34,7 @@ Core external packages (not in pyproject.toml, must be installed separately):
 - **QPolargraph**: Provides the `QScanner` base class and polargraph scanner control
 - **QInstrument**: Provides `QSR830Widget` (lock-in amplifier) and `QDS345Widget` (function generator) UI widgets, plus fake instrument implementations
 - **pyqtgraph**: Real-time scientific plotting (used by inherited `QScanner`)
-- **PyQt5** or **PyQt6** or **PySide2** or **PySide6**: Any Qt binding supported by `qtpy`
+- **PyQt6** or **PyQt5**: the Qt binding, used through `qtpy` (PySide6 is experimental)
 
 ## Running Tests
 

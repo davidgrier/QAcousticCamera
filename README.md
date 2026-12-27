@@ -49,7 +49,7 @@ qacousticcamera [--fake] [--read FILE]
 - [QInstrument](https://github.com/davidgrier/QInstrument/): Qt-based scientific instrument framework
 - [QPolargraph](https://github.com/davidgrier/QPolargraph/): polargraph scanner
 - [pyqtgraph](https://pyqtgraph.org/): real-time scientific graphics
-- [qtpy](https://github.com/spyder-ide/qtpy): Qt binding abstraction (PyQt5, PyQt6, or PySide6)
+- [qtpy](https://github.com/spyder-ide/qtpy): Qt binding abstraction (PyQt6 or PyQt5; PySide6 is experimental)
 - [numpy](https://numpy.org/), [pandas](https://pandas.pydata.org/), [scipy](https://scipy.org/)
 
 ## License
